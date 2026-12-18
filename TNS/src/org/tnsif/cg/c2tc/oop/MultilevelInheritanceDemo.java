@@ -1,6 +1,7 @@
 package org.tnsif.cg.c2tc.oop;
 
 class BankAccount1{
+	
 	double balance=50000;
 	void checkBalance() {
 		System.out.println("Balance"+balance);
