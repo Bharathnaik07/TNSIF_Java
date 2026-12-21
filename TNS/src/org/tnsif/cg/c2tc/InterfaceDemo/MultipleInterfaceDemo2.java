@@ -1,39 +1,38 @@
 package org.tnsif.cg.c2tc.InterfaceDemo;
 
-	interface BankAccount
+interface BankAccount
+{
+	default void transactionDetails()
 	{
-		default void transactionDetails()
-		{
-			System.out.println("Bank Account Details");
-		}
+		System.out.println("Bank Account Details");
 	}
-	interface UPIPayment
+}
+interface UPIPayment
+{
+	default void transactionDetails()
 	{
-		default void transactionDetails()
-		{
-			System.out.println("UPI Payment Details");
-		}
+		System.out.println("UPI Payment Details");
 	}
-	class PhonePee implements BankAccount,UPIPayment
-	{
+}
+class PhonePe implements BankAccount,UPIPayment
+{
 
-		@Override
-		public void transactionDetails() {
-			System.out.println("PhonePee Transaction Details");
-			
-			BankAccount.super.transactionDetails();
-			UPIPayment.super.transactionDetails();
-		}
+	@Override
+	public void transactionDetails() {
+		System.out.println("PhonePe Transaction Details");
 		
+		BankAccount.super.transactionDetails();
+		UPIPayment.super.transactionDetails();
+	}
+	
+}
+
+public class MultipleInterfaceDemo2 {
+
+	public static void main(String[] args) {
+		PhonePe pe=new PhonePe();
+		pe.transactionDetails();
+
 	}
 
-	public class MultipleInterfaceDemo2 {
-
-		public static void main(String[] args) {
-			PhonePee pee=new PhonePee();
-			pee.transactionDetails();
-
-		}
-
-	}
-
+}

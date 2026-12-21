@@ -9,7 +9,7 @@ public class ReverseString {
 		char[] arr=str.toCharArray();
 		
 		for(int i=arr.length-1;i>=0;i--) {
-			System.out.print(str.charAt(i)+" ");
+			System.out.print(str.charAt(i)+" ");   //instead we can use arr[i]
 		}
 	}
 
