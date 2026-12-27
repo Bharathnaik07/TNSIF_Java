@@ -4,7 +4,7 @@ public class PalindromeOrNot {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		String str="gadag";
+		String str="4664";
 		String s="";
 		
 		char[] arr=str.toCharArray();
@@ -14,10 +14,11 @@ public class PalindromeOrNot {
 			s+=arr[i];
 		}
 		
-		if(str==s) {
+		if(str.equals(s)) {
 			System.out.println("Palindrome");
-		}
+		}else {
 		System.out.println("Not a Palindrome");
+		}
 		
 	}
 
