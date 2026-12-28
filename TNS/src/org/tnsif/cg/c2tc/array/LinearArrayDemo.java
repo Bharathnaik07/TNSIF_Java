@@ -1,4 +1,4 @@
-package arraydemo;
+package org.tnsif.cg.c2tc.array;
 
 public class LinearArrayDemo {
 
